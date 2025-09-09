@@ -1,0 +1,195 @@
+Here is a demo look of the "Leoni Elevators" homepage with a modern and clean style:
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Leoni Elevators</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background: #f3f6f8;
+      color: #222;
+    }
+    header {
+      background: #004080;
+      color: white;
+      padding: 1rem 2rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      margin: 0;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 1.5rem;
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+    nav a:hover {
+      color: #80b3ff;
+    }
+    .hero {
+      background: linear-gradient(rgba(0,64,128,0.75), rgba(0,64,128,0.75)), url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1470&q=80') no-repeat center center/cover;
+      color: white;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 1rem;
+    }
+    .hero h2 {
+      font-size: 3rem;
+      margin-bottom: 0.5rem;
+      font-weight: 800;
+    }
+    .hero p {
+      font-size: 1.25rem;
+      max-width: 600px;
+    }
+    .btn-primary {
+      margin-top: 2rem;
+      background: #ffc107;
+      border: none;
+      padding: 1rem 2rem;
+      font-weight: 700;
+      color: #004080;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+      text-transform: uppercase;
+      font-size: 1rem;
+      letter-spacing: 1px;
+    }
+    .btn-primary:hover {
+      background: #e6b800;
+    }
+    section {
+      padding: 4rem 2rem;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    section h3 {
+      font-size: 2rem;
+      margin-bottom: 2rem;
+      color: #004080;
+      text-align: center;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+      gap: 2rem;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      padding: 2rem;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-10px);
+    }
+    .card h4 {
+      color: #004080;
+      margin-bottom: 1rem;
+      font-weight: 700;
+    }
+    .card p {
+      color: #555;
+      font-size: 1rem;
+    }
+    footer {
+      background: #004080;
+      color: white;
+      padding: 2rem 1rem;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+    @media (max-width: 600px) {
+      .hero h2 {
+        font-size: 2rem;
+      }
+      .hero p {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Leoni Elevators</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#products">Products</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Reliable. Innovative. Safe Elevators</h2>
+    <p>Your trusted partner for top-quality elevator solutions in Hyderabad.</p>
+    <button class="btn-primary" onclick="location.href='#products'">Explore Our Products</button>
+  </section>
+
+  <section id="about">
+    <h3>About Us</h3>
+    <p style="max-width:700px; margin: 0 auto; text-align:center;">
+      At Leoni Elevators, we combine cutting-edge technology with unmatched safety standards to deliver trusted vertical mobility solutions for modern living and commerce.
+    </p>
+  </section>
+
+  <section id="products">
+    <h3>Our Products & Services</h3>
+    <div class="cards">
+      <div class="card">
+        <h4>Residential Elevators</h4>
+        <p>Elegant, space-saving home elevators tailored for comfort and safety.</p>
+      </div>
+      <div class="card">
+        <h4>Commercial Elevators</h4>
+        <p>Robust, reliable elevators for office buildings, malls, and hotels.</p>
+      </div>
+      <div class="card">
+        <h4>Installation & Maintenance</h4>
+        <p>Expert installation and ongoing maintenance services to ensure continuous operation and safety.</p>
+      </div>
+      <div class="card">
+        <h4>Modernization & Repair</h4>
+        <p>Upgrade your existing lifts with new technology for efficiency and compliance.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h3>Contact Us</h3>
+    <p style="text-align:center; max-width:600px; margin: 0 auto;">
+      Phone: +91 12345 67890 | Email: info@leonielevators.com
+    </p>
+    <p style="text-align:center;">Visit us: 123 Elevator Lane, Hyderabad, Telangana</p>
+  </section>
+
+  <footer>
+    &copy; 2025 Leoni Elevators. All rights reserved.
+  </footer>
+</body>
+</html>
+```
+
+You can open this file in any modern browser to see a demo homepage look. This design is responsive, clean, and professional with easy navigation and call-to-action buttons.
+
+Would you like the code for additional pages or a version with more interactive features?
